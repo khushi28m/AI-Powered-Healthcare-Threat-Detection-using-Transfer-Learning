@@ -1,0 +1,5 @@
+text,label
+"SELECT * FROM users WHERE username='admin' --",malicious
+"Normal query without injection",benign
+"Click here to reset your password",phishing
+"Safe, regular content",benign
